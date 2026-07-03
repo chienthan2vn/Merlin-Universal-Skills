@@ -1,0 +1,30 @@
+{
+  "name": "qdrant",
+  "version": "1.0.0",
+  "description": "Qdrant vector database toolkit — client SDKs, deployment, monitoring, scaling, search quality optimization, model migration, and version upgrades.",
+  "author": {
+    "name": "Qdrant"
+  },
+  "keywords": [
+    "qdrant",
+    "vector-database",
+    "embedding",
+    "search",
+    "rag",
+    "semantic-search",
+    "neural-search",
+    "monitoring",
+    "scaling",
+    "deployment"
+  ],
+  "skills": [
+    "./skills/qdrant-clients-sdk",
+    "./skills/qdrant-deployment-options",
+    "./skills/qdrant-model-migration",
+    "./skills/qdrant-monitoring",
+    "./skills/qdrant-search-quality",
+    "./skills/qdrant-performance-optimization",
+    "./skills/qdrant-scaling",
+    "./skills/qdrant-version-upgrade"
+  ]
+}

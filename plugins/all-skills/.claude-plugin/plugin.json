@@ -1,0 +1,39 @@
+{
+  "name": "all-skills",
+  "version": "1.0.0",
+  "description": "Complete bundle of all shared skills — Canva design tools, Qdrant vector database tools, and document editing tools. One plugin to install everything.",
+  "author": {
+    "name": "My Marketplace"
+  },
+  "keywords": [
+    "canva",
+    "design",
+    "qdrant",
+    "vector-database",
+    "docx",
+    "document",
+    "brand-check",
+    "bulk-create",
+    "search",
+    "monitoring",
+    "scaling"
+  ],
+  "skills": [
+    "./skills/brand-check",
+    "./skills/bulk-create",
+    "./skills/edit-design",
+    "./skills/get-design-feedback",
+    "./skills/implement-feedback",
+    "./skills/resize-for-social-media",
+    "./skills/qdrant-clients-sdk",
+    "./skills/qdrant-deployment-options",
+    "./skills/qdrant-model-migration",
+    "./skills/qdrant-monitoring",
+    "./skills/qdrant-performance-optimization",
+    "./skills/qdrant-scaling",
+    "./skills/qdrant-search-quality",
+    "./skills/qdrant-version-upgrade",
+    "./skills/docx-edit-skill-v1",
+    "./skills/docx-handler"
+  ]
+}

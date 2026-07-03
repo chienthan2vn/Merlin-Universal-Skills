@@ -1,0 +1,23 @@
+{
+  "name": "my-marketplace",
+  "displayName": "My Marketplace",
+  "description": "Shared skills and MCP servers — Canva design skills, Qdrant vector database skills, and document tools",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "all-skills",
+      "path": "./plugins/all-skills",
+      "version": "1.0.0"
+    },
+    {
+      "name": "canva",
+      "path": "./plugins/canva",
+      "version": "1.0.0"
+    },
+    {
+      "name": "qdrant",
+      "path": "./plugins/qdrant",
+      "version": "1.0.0"
+    }
+  ]
+}

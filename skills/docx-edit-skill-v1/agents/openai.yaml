@@ -1,0 +1,4 @@
+interface:
+  display_name: "DOCX Edit"
+  short_description: "Create and edit Word documents"
+  default_prompt: "Use $docx-edit to create or update a DOCX file while preserving formatting."
